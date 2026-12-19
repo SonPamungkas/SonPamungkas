@@ -41,9 +41,9 @@
 ### 🦴 About Me
 
 - 🥚 Still learning, still trying
+- 🦕 Sorry that i can't optimize nor get some feature to work
 - 🦖 Trying my best at making human slop but
-- 🦕 Disclaimer: Some of my slops were mixed with AI slop
-- 🌋 Sorry that i can't optimize nor get some feature to work
+- 🌋 Disclaimer: Some of my slops were mixed with AI slop
 
 ```text
                       __      Kingdom:   Animalia
