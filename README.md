@@ -112,7 +112,21 @@
 
 </div>
 
-<img width="640" height="360" alt="dino" src="https://github.com/user-attachments/assets/c4b5657e-8c06-4b49-ad3c-f8ef12000794" />
+---
+
+### 🕹️ Mini-Game: Offline Dino Arcade
+
+<div align="center">
+  <a href="https://chromedino.com/" target="_blank">
+    <img src="asset/dino-arcade.gif" width="540" alt="Play Offline Dino Game" />
+  </a>
+  <br />
+  <a href="https://chromedino.com/" target="_blank">
+    <img src="https://img.shields.io/badge/▶%20CLICK%20TO%20PLAY-OFFLINE%20DINO-15803d?style=for-the-badge" alt="Click to Play Offline Dino" />
+  </a>
+  <br />
+  <sub>🦖 <i>Click the arcade banner above to launch the live HTML5 Dino runner.</i></sub>
+</div>
 
 <div align="center">
   <sub>🌋 <i>"Code, uh, finds a way."</i> 🌿</sub>
