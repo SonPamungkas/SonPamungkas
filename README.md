@@ -14,7 +14,7 @@
 
 <!-- Jurassic Typing Header -->
 <a href="https://github.com/SonPamungkas">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Putra+Pamungkas;AKA+Neutral+Observer+%F0%9F%A6%96;Studying+Digital+Development;3D,+CAD,+Code+%26+Dino+Enthusiast;Still+a+learning+ameteur" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Putra+Pamungkas;AKA+Neutral+Observer+%F0%9F%A6%96;Studying+Digital+Development;3D,+CAD,+Code+%26+Dino+Enthusiast;Still+an+amateur" alt="Typing SVG" />
 </a>
 
 <p align="center">
