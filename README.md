@@ -31,7 +31,7 @@
   <img src="https://komarev.com/ghpvc/?username=SonPamungkas&label=Visitors&color=15803d&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/SonPamungkas?label=Pack%20Members&style=flat-square&color=1e293b" alt="Followers" />
   <img src="https://img.shields.io/badge/Era-Jurassic-166534?style=flat-square" alt="Era: Jurassic" />
-  <img src="https://img.shields.io/badge/Threat%20Level-Clever%20Girl-d97706?style=flat-square" alt="Threat Level: Clever Girl" />
+  <img src="https://img.shields.io/badge/Skill%20Level-Code,%20uh,%20finds%20a%20way-d97706?style=flat-square" alt="Skill Level:"  />
 </p>
 
 </div>
@@ -117,8 +117,4 @@
   </a>
   <br />
   <sub>🦖 <i>Disconnect from internet to play.</i></sub>
-</div>
-
-<div align="center">
-  <sub>🌋 <i>"Code, uh, finds a way."</i> 🌿</sub>
 </div>
