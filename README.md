@@ -116,5 +116,5 @@
     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Playing_T-Rex_Runner.gif" alt="Click to Play Offline Dino Game" />
   </a>
   <br />
-  <sub>🦖 <i>Disconnect from internet to play.</i></sub>
+  <sub>🦖 <i>Disconnect your internet to play.</i></sub>
 </div>
