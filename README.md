@@ -108,24 +108,14 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pamungkas.son)
 [![Discord](https://img.shields.io/badge/Discord-Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ucdrd2wAP)
-[![Play Dino](https://img.shields.io/badge/Offline%20Dino-Play%20Now-15803d?style=for-the-badge)](https://chromedino.com/)
-
-</div>
 
 ---
 
-### 🕹️ Mini-Game: Offline Dino Arcade
-
-<div align="center">
-  <a href="https://chromedino.com/" target="_blank">
-    <img src="asset/dino-arcade.gif" width="540" alt="Play Offline Dino Game" />
+  <a href="https://chromedino.com/">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Playing_T-Rex_Runner.gif" alt="Click to Play Offline Dino Game" />
   </a>
   <br />
-  <a href="https://chromedino.com/" target="_blank">
-    <img src="https://img.shields.io/badge/▶%20CLICK%20TO%20PLAY-OFFLINE%20DINO-15803d?style=for-the-badge" alt="Click to Play Offline Dino" />
-  </a>
-  <br />
-  <sub>🦖 <i>Click the arcade banner above to launch the live HTML5 Dino runner.</i></sub>
+  <sub>🦖 <i>Disconnect from internet to play.</i></sub>
 </div>
 
 <div align="center">
