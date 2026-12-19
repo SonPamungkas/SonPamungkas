@@ -1,13 +1,18 @@
 ```text
-====================================================
-             WELCOME TO JURASSIC CODE
-====================================================
-                      __
-                     / _)
-            _.----._/ /
-           /         /
-        __/ (  | (  |
-       /__.-'|_|--|_|
+==========================================================================
+                       WELCOME TO JURASSIC CODE
+==========================================================================
+                   ______     Kingdom:   Animalia
+                  /    o \    Phylum:    Chordata
+                 |    ____|   Class:     Reptilia
+                 |   /___     Clade:     Dinosauria; Saurischia; Theropoda
+        __      /   /         Family:    Tyrannosauridae
+       /  \____/   /==        Subfamily: Tyrannosaurinae
+      /           /           Genus:     Tyrannosaurus
+     /   /\______/
+    /__ /  \  |
+           | |
+          /_|_|
 ```
 
 <div align="center">
@@ -41,16 +46,12 @@
 - 🌋 Sorry that i can't optimize nor get some feature to work
 
 ```text
-                     /\  /\
-                 /\ /  \/  \ /\
-                /  V        V  \
-       __   ___/                \___
-      /  \_/                        \__
-     /                               o \
-    <_______     .----------.     _____/
-            \___/            \___/
-            | |              | |
-            |_|              |_|
+                      __      Kingdom:   Animalia
+                     / _)     Phylum:    Chordata
+            _.----._/ /       Class:     Reptilia
+           /         /        Clade:     Dinosauria; Saurischia; Sauropoda
+        __/ (  | (  |         Family:    Brachiosauridae
+       /__.-'|_|--|_|         Genus:     Brachiosaurus
 ```
 
 ---
@@ -80,15 +81,15 @@
 ### 🌿 Excavation Log (GitHub Activity)
 
 ```text
-                            /\
-                           /  \
-                  ________/  / \__
-                _/          |  o  \___
-               /            |         \__
-              /   .------.  \_____   ____>
-             /___/        \_______\-'
-                 | |      | |
-                 |_|      |_|
+                  /\                Kingdom:   Animalia
+                 /  \     /         Phylum:    Chordata
+        ________/  / \__/ /         Class:     Reptilia
+      _/          |  o  \/__        Clade:     Dinosauria; Ornithischia; Ceratopsia
+     /            |         \__     Family:    Ceratopsidae
+    /   .------.  \_____   ____>    Subfamily: Chasmosaurinae
+   /___/        \_______\-'         Genus:     Triceratops
+       | |      | |
+       |_|      |_|
 ```
 
 <div align="center">
